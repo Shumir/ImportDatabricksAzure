@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "config": {
+    "bundle": {
+      "name": "lakeflowbundlesample",
+      "target": "dev",
+      "mode": "development",
+      "git": {
+        "branch": "main",
+        "origin_url": "https://github.com/WojtekKRK/Databricks.git",
+        "bundle_root_path": "lakeflowbundlesample"
+      }
+    },
+    "workspace": {
+      "file_path": "/Workspace/Users/wojciechlewek@gmail.com/Databricks/lakeflowbundlesample"
+    },
+    "resources": {
+      "jobs": {
+        "sample_job": {
+          "id": "604704716551140",
+          "relative_path": "resources/sample_job.job.yml"
+        }
+      },
+      "pipelines": {
+        "lakeflowbundlesample_etl": {
+          "id": "0eff18fa-2b16-4236-8076-7bc19b0c9529",
+          "relative_path": "resources/lakeflowbundlesample_etl.pipeline.yml"
+        }
+      }
+    },
+    "presets": {
+      "source_linked_deployment": true
+    }
+  },
+  "extra": {
+    "git_folder_path": "/Workspace/Users/wojciechlewek@gmail.com/Databricks"
+  }
+}

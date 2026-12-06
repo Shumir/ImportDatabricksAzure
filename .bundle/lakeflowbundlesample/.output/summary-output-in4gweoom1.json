@@ -1,0 +1,194 @@
+{
+  "bundle": {
+    "deployment": {
+      "lock": {
+        "enabled": false
+      }
+    },
+    "environment": "dev",
+    "git": {
+      "actual_branch": "main",
+      "branch": "main",
+      "bundle_root_path": "lakeflowbundlesample",
+      "origin_url": "https://github.com/WojtekKRK/Databricks.git"
+    },
+    "mode": "development",
+    "name": "lakeflowbundlesample",
+    "target": "dev",
+    "uuid": "30624d44-e734-4241-b4aa-a721262eda3a"
+  },
+  "include": [
+    "resources/lakeflowbundlesample_etl.pipeline.yml",
+    "resources/sample_job.job.yml"
+  ],
+  "presets": {
+    "jobs_max_concurrent_runs": 4,
+    "name_prefix": "[dev wojciechlewek] ",
+    "pipelines_development": true,
+    "source_linked_deployment": true,
+    "tags": {
+      "dev": "wojciechlewek"
+    },
+    "trigger_pause_status": "PAUSED"
+  },
+  "resources": {
+    "jobs": {
+      "sample_job": {
+        "deployment": {
+          "kind": "BUNDLE",
+          "metadata_file_path": "/Workspace/Users/wojciechlewek@gmail.com/.bundle/lakeflowbundlesample/dev/state/metadata.json"
+        },
+        "edit_mode": "UI_LOCKED",
+        "environments": [
+          {
+            "environment_key": "default",
+            "spec": {
+              "environment_version": "4"
+            }
+          }
+        ],
+        "format": "MULTI_TASK",
+        "id": "604704716551140",
+        "max_concurrent_runs": 4,
+        "name": "[dev wojciechlewek] sample_job",
+        "parameters": [
+          {
+            "default": "test",
+            "name": "catalog"
+          },
+          {
+            "default": "wojciechlewek",
+            "name": "schema"
+          }
+        ],
+        "queue": {
+          "enabled": true
+        },
+        "tags": {
+          "dev": "wojciechlewek"
+        },
+        "tasks": [
+          {
+            "pipeline_task": {
+              "pipeline_id": "${resources.pipelines.lakeflowbundlesample_etl.id}"
+            },
+            "task_key": "refresh_pipeline"
+          }
+        ],
+        "trigger": {
+          "pause_status": "PAUSED",
+          "periodic": {
+            "interval": 1,
+            "unit": "DAYS"
+          }
+        },
+        "url": "https://adb-2842099167452441.1.azuredatabricks.net/jobs/604704716551140"
+      }
+    },
+    "pipelines": {
+      "lakeflowbundlesample_etl": {
+        "catalog": "test",
+        "channel": "CURRENT",
+        "deployment": {
+          "kind": "BUNDLE",
+          "metadata_file_path": "/Workspace/Users/wojciechlewek@gmail.com/.bundle/lakeflowbundlesample/dev/state/metadata.json"
+        },
+        "development": true,
+        "edition": "ADVANCED",
+        "environment": {
+          "dependencies": [
+            "--editable /Workspace/Users/wojciechlewek@gmail.com/Databricks/lakeflowbundlesample"
+          ]
+        },
+        "id": "0eff18fa-2b16-4236-8076-7bc19b0c9529",
+        "libraries": [
+          {
+            "glob": {
+              "include": "/Workspace/Users/wojciechlewek@gmail.com/Databricks/lakeflowbundlesample/src/lakeflowbundlesample_etl/transformations/**"
+            }
+          }
+        ],
+        "name": "[dev wojciechlewek] lakeflowbundlesample_etl",
+        "root_path": "/Workspace/Users/wojciechlewek@gmail.com/Databricks/lakeflowbundlesample/src/lakeflowbundlesample_etl",
+        "schema": "wojciechlewek",
+        "serverless": true,
+        "tags": {
+          "dev": "wojciechlewek"
+        },
+        "url": "https://adb-2842099167452441.1.azuredatabricks.net/pipelines/0eff18fa-2b16-4236-8076-7bc19b0c9529"
+      }
+    }
+  },
+  "sync": {
+    "paths": [
+      "."
+    ]
+  },
+  "variables": {
+    "catalog": {
+      "default": "test",
+      "description": "The catalog to use",
+      "value": "test"
+    },
+    "schema": {
+      "default": "wojciechlewek",
+      "description": "The schema to use",
+      "value": "wojciechlewek"
+    }
+  },
+  "workspace": {
+    "artifact_path": "/Workspace/Users/wojciechlewek@gmail.com/.bundle/lakeflowbundlesample/dev/artifacts",
+    "current_user": {
+      "active": true,
+      "displayName": "Wojtek Lewy",
+      "domain_friendly_name": "wojciechlewek",
+      "emails": [
+        {
+          "primary": true,
+          "type": "work",
+          "value": "wojciechlewek@gmail.com"
+        }
+      ],
+      "entitlements": [
+        {
+          "value": "allow-cluster-create"
+        },
+        {
+          "value": "allow-instance-pool-create"
+        }
+      ],
+      "externalId": "7bceb6f0-3e3b-47d2-adcd-7b8f3afe07c8",
+      "groups": [
+        {
+          "$ref": "Groups/1125742128324025",
+          "display": "users",
+          "type": "direct",
+          "value": "1125742128324025"
+        },
+        {
+          "$ref": "Groups/1088548913627746",
+          "display": "admins",
+          "type": "direct",
+          "value": "1088548913627746"
+        }
+      ],
+      "id": "8698225795131489",
+      "name": {
+        "familyName": "Lewy",
+        "givenName": "Wojtek"
+      },
+      "schemas": [
+        "urn:ietf:params:scim:schemas:core:2.0:User",
+        "urn:ietf:params:scim:schemas:extension:workspace:2.0:User"
+      ],
+      "short_name": "wojciechlewek",
+      "userName": "wojciechlewek@gmail.com"
+    },
+    "file_path": "/Workspace/Users/wojciechlewek@gmail.com/.bundle/lakeflowbundlesample/dev/files",
+    "host": "https://adb-2842099167452441.1.azuredatabricks.net",
+    "profile": "workspace_profile",
+    "resource_path": "/Workspace/Users/wojciechlewek@gmail.com/.bundle/lakeflowbundlesample/dev/resources",
+    "root_path": "/Workspace/Users/wojciechlewek@gmail.com/.bundle/lakeflowbundlesample/dev",
+    "state_path": "/Workspace/Users/wojciechlewek@gmail.com/.bundle/lakeflowbundlesample/dev/state"
+  }
+}

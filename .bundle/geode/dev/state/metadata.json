@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "config": {
+    "bundle": {
+      "git": {
+        "bundle_root_path": "."
+      }
+    },
+    "workspace": {
+      "file_path": "/Workspace/Users/wojciechlewek@gmail.com/.bundle/geode/dev/files"
+    },
+    "resources": {
+      "jobs": {
+        "geode_job": {
+          "relative_path": "resources/geode.job.yml"
+        }
+      }
+    }
+  }
+}

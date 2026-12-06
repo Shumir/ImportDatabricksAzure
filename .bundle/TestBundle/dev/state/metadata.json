@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "config": {
+    "bundle": {
+      "git": {
+        "bundle_root_path": "."
+      }
+    },
+    "workspace": {
+      "file_path": "/Workspace/Users/wojciechlewek@gmail.com/.bundle/TestBundle/dev/files"
+    },
+    "resources": {
+      "jobs": {
+        "TestBundle_job": {
+          "id": "113958801329742",
+          "relative_path": "resources/TestBundle.job.yml"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 0,
+   "metadata": {
+    "application/vnd.databricks.v1+cell": {
+     "cellMetadata": {
+      "byteLimit": 10485760,
+      "rowLimit": 1000
+     },
+     "inputWidgets": {},
+     "nuid": "6e72e1e8-cc4f-4ca6-aa82-69314975b269",
+     "showTitle": false,
+     "tableResultSettingsMap": {},
+     "title": ""
+    }
+   },
+   "outputs": [],
+   "source": [
+    "DROP SCHEMA dbt_wlewek_bronze CASCADE;\n",
+    "DROP SCHEMA dbt_wlewek_silver CASCADE;\n",
+    "DROP SCHEMA dbt_wlewek_gold CASCADE;"
+   ]
+  }
+ ],
+ "metadata": {
+  "application/vnd.databricks.v1+notebook": {
+   "computePreferences": null,
+   "dashboards": [],
+   "environmentMetadata": null,
+   "inputWidgetPreferences": null,
+   "language": "sql",
+   "notebookMetadata": {
+    "pythonIndentUnit": 4,
+    "sqlQueryOptions": {
+     "applyAutoLimit": true,
+     "catalog": "dbt_project_catalog",
+     "schema": "dbt_wlewek_bronze"
+    }
+   },
+   "notebookName": "New Query 2024-12-19 12:36pm",
+   "widgets": {}
+  },
+  "language_info": {
+   "name": "sql"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 0
+}
